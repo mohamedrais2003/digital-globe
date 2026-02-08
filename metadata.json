@@ -1,0 +1,8 @@
+
+{
+  "name": "Digital Globe Printing Services",
+  "description": "A premium, high-tech showcase for Digital Globe, providing professional printing solutions across digital, sublimation, offset, and laser printing technologies.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
